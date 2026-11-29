@@ -1,6 +1,10 @@
 # Osobní stránka
 
-Osobní stránka Patrika Říhy, která respektuje nastavení zařízení uživatele a splňuje WCAG 2.2 na úrovni AA.
+Osobní stránka Patrika Říhy, studenta oboru IT Programování na SPŠE Ječná. Představuje mě, moje projekty a dovednosti. Respektuje nastavení zařízení uživatele (šířka okna, tmavý režim, vyšší kontrast, omezený pohyb, omezená průhlednost, vynucené barvy) a splňuje WCAG 2.2 na úrovni AA.
+
+## Nasazená stránka
+
+https://patrikrihaa.github.io/osobni-stranka/
 
 ## Struktura
 
@@ -23,4 +27,4 @@ Osobní stránka Patrika Říhy, která respektuje nastavení zařízení uživa
 
 ## Spuštění
 
-Stačí otevřít `index.html` v prohlížeči.
+Stačí otevřít `index.html` v prohlížeči. Nasazení na GitHub Pages zajišťuje workflow `.github/workflows/pages.yml`.
