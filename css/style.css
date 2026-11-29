@@ -360,4 +360,35 @@ main:focus {
   }
 }
 
-@media (forced-colors: active) {}
+@media (forced-colors: active) {
+
+  .card,
+  nav a {
+    border: 0.125rem solid CanvasText;
+  }
+
+  th,
+  td {
+    border-bottom: 0.0625rem solid CanvasText;
+  }
+
+  a {
+    color: LinkText;
+  }
+
+  nav a:hover {
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  .skip-link {
+    background-color: ButtonFace;
+    color: ButtonText;
+    border: 0.125rem solid ButtonText;
+  }
+
+  :focus-visible {
+    outline: 0.25rem solid Highlight;
+    outline-offset: 0.25rem;
+  }
+}
