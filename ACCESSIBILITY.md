@@ -8,7 +8,7 @@ Zpráva o přístupnosti osobní stránky. U každého nálezu je hash commitu, 
 | --- | --- | --- |
 | Lighthouse (Accessibility) | 100 | 100 |
 | axe-core (porušení WCAG 2.2 A a AA) | 0 | 0 |
-| WAVE (Errors a Contrast Errors) | DOPLNIT | DOPLNIT |
+| WAVE (Errors a Contrast Errors) | 0 | 0 |
 | Test klávesnicí | Fokus byl po skip linku na main bez viditelného rámečku | Tab prochází skip link, navigaci a e-mail, rámeček je vždy vidět |
 
 ## Nalezené problémy a jejich opravy
