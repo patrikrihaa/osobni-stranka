@@ -220,10 +220,6 @@ footer {
   transform: none;
 }
 
-main:focus {
-  outline: none;
-}
-
 @media (min-width: 40em) {
   nav ul {
     flex-direction: row;
