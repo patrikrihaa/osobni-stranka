@@ -16,8 +16,8 @@ Zpráva o přístupnosti osobní stránky. U každého nálezu je hash commitu, 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
 | Barva odkazů měla kontrast jen 2,9:1 a 3,7:1 místo 4,5:1 | Ruční výpočet kontrastu při zkoušce konfliktu barev | `7f6c116` | 1.4.3 |
-| Alty obrázků projektů byly příliš obecné (Vzhled webu) a neříkaly, co je na snímku | Ruční kontrola alternativních textů | `HASH_ALT` | 1.1.1 |
-| Po skip linku měl main `outline: none` bez náhrady, takže nebylo vidět, kde je fokus | Test klávesnicí a kontrola CSS | `HASH_FOCUS` | 2.4.7 |
+| Alty obrázků projektů byly příliš obecné (Vzhled webu) a neříkaly, co je na snímku | Ruční kontrola alternativních textů | `e1f0087` | 1.1.1 |
+| Po skip linku měl main `outline: none` bez náhrady, takže nebylo vidět, kde je fokus | Test klávesnicí a kontrola CSS | `4add7a2` | 2.4.7 |
 
 ## Test media rules
 
